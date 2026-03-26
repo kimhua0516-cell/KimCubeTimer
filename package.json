@@ -1,0 +1,12 @@
+{
+  "name": "cubing-timer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "node node_modules/typescript/bin/tsc",
+    "watch": "node node_modules/typescript/bin/tsc --watch"
+  },
+  "dependencies": {
+    "typescript": "^6.0.2"
+  }
+}
